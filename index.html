@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificate Test </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    <meta name="robots" content="noindex, nofollow">
+  <script>
+    document.addEventListener('contextmenu', event => event.preventDefault());
+    document.onkeydown = function(e) {
+      if (e.keyCode == 123 || (e.ctrlKey && e.shiftKey && e.keyCode == 'I'.charCodeAt(0))) {
+        return false;
+      }
+    };
+  </script>
+    
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="assets/e6277ddc-e988-49e8-b298-b7b141025e62 (1).svg" alt="">
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Candidats au test <span class="arrow-down"></span></a></li>
+                    <li><a href="#">Établissements <span class="arrow-down"></span></a></li>
+                    <li><a href="#">Chercheurs <span class="arrow-down"></span></a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="https://englishtest.duolingo.com/login" class="btn btn-secondary">Se connecter</a>
+                <a href="https://certs.duolingo.com/register" class="btn btn-primary">S'inscrire</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="certificate-wrapper">
+            <div class="certificate-header">
+                <span>Certificat</span>
+                <a href="#" class="print-btn" onclick="window.print(); return false;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+                    <span>Imprimer</span>
+                </a>
+            </div>
+
+            <div class="certificate-body">
+                <div class="official-header">
+                    <div class="logo2">
+                        <img src="assets/e6277ddc-e988-49e8-b298-b7b141025e62 (1).svg" alt="">
+                    </div>
+                    <span class="official-tag">OFFICIAL CERTIFICATE</span>
+                </div>
+                
+                <hr class="divider">
+
+                                <!-- NOUVELLE STRUCTURE HTML - À COPIER/COLLER -->
+                <div class="user-info">
+                    <!-- 1. La photo de profil reste la même -->
+                    <img src="assets/WhatsApp Image 2025-07-23 at 10.25.32.jpeg" alt="Profile Picture" class="profile-pic">
+
+                    <!-- 2. Un NOUVE conteneur pour TOUT le texte à droite -->
+                    <div class="user-text-content">
+                        <!-- Le nom est en haut et prend toute la largeur -->
+                        <h2>Douma Zokou Loycee, Ice Taï-Ana</h2>
+
+                        <!-- 3. Une grille pour les deux colonnes de détails en dessous -->
+                        <div class="user-details-grid">
+                            <div class="user-details">
+                                <p><strong>Date of birth:</strong> April 08, 2004</p>
+                                <p><strong>Test taken:</strong> july 13, 2025</p>
+                            </div>
+                            <div class="certificate-id">
+                                <p><strong>Certificate ID:</strong> uaqinys6sdtfOsjv</p>
+                                <p><strong>Link:</strong> <a href="index.html" target="_blank">certs.duolingo.com/uaqinys6sdtf0sjv</a></p>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Fin de la section -->
+
+                <hr class="divider">
+
+               <!-- ====================== OVERALL SCORE (Duolingo-like) ====================== -->
+<div class="score-section" id="overall-score">
+  <h3>Overall Score</h3>
+
+  <!-- score-box = carte encadrée (bordure grise) -->
+  <div class="score-box" data-score="130" data-score-min="10" data-score-max="160" aria-labelledby="overall-score-label" role="group">
+    
+    <!-- Colonne jauge -->
+    <div class="score-box-gauge">
+        <a href="https://link-certs.vercel.app" target="_blank">
+  <img src="assets/WhatsApp Image 2025-07-23 at 19.57.06.jpeg" alt="Certificat officiel" style="cursor: pointer;">
+</a>
+
+      <!-- <figure class="det-gauge" aria-label="Overall score 130 out of 160">
+         SVG : taille contrôlée en CSS via width/height <!->
+        <svg viewBox="0 0 120 120" class="det-gauge-svg" role="img" aria-hidden="true" focusable="false">
+           Anneau de fond -->
+         <!--  <circle class="det-gauge-track" cx="60" cy="60" r="54" /> -->
+          <!-- Progression : longueur calculée en ligne (80%) -->
+          <!-- circumf = 2πr ≈ 339.29; dashoffset = (1-0.8)*339.29 ≈ 67.86 
+          <circle class="det-gauge-progress" cx="60" cy="60" r="54"
+                  stroke-dasharray="339.292"
+                  stroke-dashoffset="67.858" />
+        </svg>
+        <figcaption class="det-gauge-center">
+          <span class="det-gauge-score">130</span>
+          <span class="det-gauge-scale">
+            <span class="det-gauge-min">10</span>
+            <span class="det-gauge-max">160</span>
+          </span>
+        </figcaption>
+      </figure>  -->
+    </div> 
+
+    <!-- Colonne description -->
+    <div class="score-box-desc">
+      <h4 id="overall-score-label">Advanced: CEFR C1</h4>
+      <ul class="score-bullets">
+        <li>
+          <span class="check-icon" aria-hidden="true"></span>
+          <span>Can understand a wide range of demanding, longer texts, and recognize implicit meaning.</span>
+        </li>
+        <li>
+          <span class="check-icon" aria-hidden="true"></span>
+          <span>Can express themselves fluently and spontaneously, using language flexibly and effectively for various purposes.</span>
+        </li>
+        <li>
+          <span class="check-icon" aria-hidden="true"></span>
+          <span>Can produce clear, well-structured, detailed text on complex subjects, with controlled use of connectors and cohesive devices.</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+<!-- ========================================================================== -->
+
+                
+                <div class="subscores-section">
+                    <h3>Individual Subscores</h3>
+                    <div class="subscore-grid">
+                        <div class="subscore-item">
+                            <span class="subscore-title">SPEAKING</span>
+                            <span class="subscore-value">130</span>
+                        </div>
+                        <div class="subscore-item">
+                            <span class="subscore-title">WRITING</span>
+                            <span class="subscore-value">145</span>
+                        </div>
+                        <div class="subscore-item">
+                            <span class="subscore-title">READING</span>
+                            <span class="subscore-value">135</span>
+                        </div>
+                        <div class="subscore-item">
+                            <span class="subscore-title">LISTENING</span>
+                            <span class="subscore-value">115</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="subscores-section">
+                    <h3>Integrated Subscores</h3>
+                     <div class="subscore-grid">
+                        <div class="subscore-item">
+                            <span class="subscore-title">PRODUCTION</span>
+                            <span class="subscore-value">140</span>
+                            <span class="subscore-ability">Ability to speak and write</span>
+                        </div>
+                        <div class="subscore-item">
+                            <span class="subscore-title">LITERACY</span>
+                            <span class="subscore-value">140</span>
+                            <span class="subscore-ability">Ability to write and read</span>
+                        </div>
+                        <div class="subscore-item">
+                            <span class="subscore-title">COMPREHENSION</span>
+                            <span class="subscore-value">125</span>
+                            <span class="subscore-ability">Ability to read and listen</span>
+                        </div>
+                        <div class="subscore-item">
+                            <span class="subscore-title">CONVERSATION</span>
+                            <span class="subscore-value">125</span>
+                            <span class="subscore-ability">Ability to listen and speak</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="verify-text">
+                    Verify this certificate's authenticity at <a href="https://englishtest.duolingo.com/institutions/overview?open_modal=true" target="_blank">englishtest.duolingo.com/verify</a>
+                </p>
+
+            </div>
+        </div>
+    </main>
+
+        <!-- ... fin de la balise <main> ... -->
+
+    <footer class="main-footer-section">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-logo-column">
+                    <div class="footer-logo">
+                         <!-- SVG du logo Duolingo en blanc -->
+                        <img src="assets/téléchargement.svg" alt="">
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Candidats au test</h4>
+                    <ul>
+                        <li><a href="https://certs.duolingo.com/test_takers">Présentation</a></li>
+                        <li><a href="https://certs.duolingo.com/test_takers/accepting_institutions">Établissements qui acceptent le test</a></li>
+                        <li><a href="https://certs.duolingo.com/test_takers/scores">Notation du test</a></li>
+                        <li><a href="https://certs.duolingo.com/register">Se préparer au test</a></li>
+                        <li><a href="https://certs.duolingo.com/test_takers/accommodations">Aménagements</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Établissements</h4>
+                    <ul>
+                        <li><a href="https://certs.duolingo.com/institutions/overview">Présentation</a></li>
+                        <li><a href="https://certs.duolingo.com/institutions/security">Sécurité du test</a></li>
+                        <li><a href="https://certs.duolingo.com/institutions/scores">Notation du test</a></li>
+                        <li><a href="https://certs.duolingo.com/institutions/access">Programme d'accès</a></li>
+                        <li><a href="https://certs.duolingo.com/institutions/resources">Ressources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Chercheurs</h4>
+                    <ul>
+                        <li><a href="https://certs.duolingo.com/test_takers">Présentation</a></li>
+                        <li><a href="https://certs.duolingo.com/research/publications">Publications</a></li>
+                        <li><a href="https://certs.duolingo.com/research/standards">Normes</a></li>
+                        <li><a href="https://certs.duolingo.com/research/our_team">Notre équipe</a></li>
+                        <li><a href="https://certs.duolingo.com/research/grants">Subventions et financements</a></li>
+                        <li><a href="https://blog.englishtest.duolingo.com/">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Aide</h4>
+                    <ul>
+                        <li><a href="https://testcenter.zendesk.com/hc/fr">Centre d'aide</a></li>
+                        <li><a href="https://certs.duolingo.com/terms_of_service">Conditions d'utilisation</a></li>
+                        <li><a href="https://certs.duolingo.com/privacy">Politique de confidentialité</a></li>
+                        <li><a href="https://certs.duolingo.com/whistleblower">Formulaire de signalement</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-bottom">
+                <div class="language-selector">
+                    <!-- SVG globe -->
+                    <svg xmlns="assets/e6277ddc-e988-49e8-b298-b7b141025e62 (1).svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                    <span>Français</span>
+                </div>
+                <div class="social-icons">
+                    <!-- SVG icônes sociales -->
+                    <a href="#" aria-label="Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3V2z"></path></svg></a>
+                    <a href="https://www.instagram.com/duolingoenglishtest/" aria-label="Instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m9.65 1.5a1.25 1.25 0 1 1-2.5 0 1.25 1.25 0 0 1 2.5 0M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"></path></svg></a>
+                    <a href="https://www.linkedin.com/authwall?trk=bf&trkInfo=AQFzQyA1YwxwYwAAAZg3G1lgt9CdTk51lJf9tuHCUPjWz-VudO2V0BQkWYnJb3gD2Ord6D1g8R_fejw9-P95areU-QWzICysFpVCgZRM2G9RAPm0saopPgsHEJAX_ypwxJELpgU=&original_referer=&sessionRedirect=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fduolingo-english-test-%2F" aria-label="LinkedIn"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-3.06v8.37h3.06v-4.57c0-1.21.62-2.21 2.21-2.21s1.55 1 1.55 2.21v4.57h3.32zM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68zm-1.44 1.71h3.06v8.37H5.44z"></path></svg></a>
+                    <a href="https://x.com/duolingoentest" aria-label="Twitter"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98-3.56-.18-6.73-1.89-8.84-4.48-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.22-1.95-.55v.05c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.94.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21c7.35 0 11.38-6.08 11.38-11.38 0-.17 0-.34-.01-.51.78-.57 1.45-1.28 1.97-2.09z"></path></svg></a>
+                    <a href="https://www.youtube.com/c/DuolingoEnglishTest" aria-label="YouTube"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M21.58 7.19c-.23-.86-.9-1.52-1.76-1.75C18.26 5 12 5 12 5s-6.26 0-7.82.44c-.86.23-1.52.89-1.76 1.75C2 8.75 2 12 2 12s0 3.25.42 4.81c.23.86.9 1.52 1.76 1.75C5.74 19 12 19 12 19s6.26 0 7.82-.44c.86-.23 1.52-.89 1.76-1.75C22 15.25 22 12 22 12s0-3.25-.42-4.81zM9.5 15.5V8.5l6 3.5-6 3.5z"></path></svg></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
+</body>
+</html>

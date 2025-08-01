@@ -1,0 +1,783 @@
+/* --- Réinitialisation et styles globaux --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #f7f7f7;
+    color: #3c3c3c;
+    line-height: 1.6;
+}
+
+a {
+    color: #1c99ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* --- Header de la page --- */
+.main-header {
+    background-color: #fff;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: #58a700;
+}
+
+.logo-icon {
+    margin-right: 0.5rem;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.main-nav a {
+    color: #777;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.main-nav a:hover {
+    color: #3c3c3c;
+}
+
+.arrow-down {
+    display: inline-block;
+    width: 0;
+    height: 0;
+    margin-left: 0.3rem;
+    vertical-align: middle;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 4px solid #777;
+}
+
+.btn {
+    padding: 0.6rem 1.2rem;
+    border-radius: 12px;
+    font-weight: 700;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-primary {
+    background-color: #58a700;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #68c000;
+    text-decoration: none;
+}
+
+.btn-secondary {
+    border-color: #e5e5e5;
+    color: #58a700;
+    background-color: #fff;
+}
+
+.btn-secondary:hover {
+    background-color: #f7f7f7;
+    text-decoration: none;
+}
+
+.header-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+/* --- Contenu principal et carte de certificat --- */
+.main-content {
+    padding: 2rem;
+}
+
+.certificate-wrapper {
+    max-width: 850px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    margin-bottom: 60px;
+}
+
+.certificate-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #fff;
+    border-bottom: 1px solid #e5e5e5;
+    color: #777;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.9rem;
+}
+
+.print-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #1c99ff;
+}
+
+.print-btn:hover {
+    text-decoration: none;
+}
+
+.certificate-body {
+    padding: 2rem;
+}
+
+.official-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.official-tag {
+    color: #afafaf;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.divider {
+    border: 0;
+    border-top: 1px solid #e5e5e5;
+    margin: 1.5rem 0;
+}
+
+/* --- Infos utilisateur --- */
+/* --- Infos utilisateur (CORRECTION FINALE POUR UN RÉSULTAT IDENTIQUE) --- */
+
+/* Conteneur principal: Photo à gauche, bloc de texte à droite */
+.user-info {
+    display: flex;
+    align-items: flex-start; /* Aligne le haut de la photo avec le haut du texte */
+    gap: 1.5rem;
+}
+
+/* Photo de profil */
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 16px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+/* Conteneur pour tout le texte, il prend le reste de la place */
+.user-text-content {
+    flex-grow: 1;
+}
+
+/* Style du nom */
+.user-text-content h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 0.75rem; /* Espace entre le nom et la grille de détails */
+}
+
+/* LA CLÉ EST ICI : Crée une grille à 2 colonnes pour les détails */
+.user-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Deux colonnes de largeur égale */
+    gap: 1rem; /* Espace entre les deux colonnes */
+}
+
+/* Styles pour les paragraphes, qui s'appliquent maintenant aux deux colonnes */
+.user-details p, .certificate-id p {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 0.2rem;
+}
+
+.user-details strong, .certificate-id strong {
+    color: #3c3c3c;
+}
+
+
+/* --- RESPONSIVITÉ POUR LA SECTION INFO UTILISATEUR --- */
+@media (max-width: 768px) {
+    /* Sur mobile, la photo passe au-dessus du bloc de texte */
+    .user-info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    /* Les deux colonnes de la grille s'empilent l'une sur l'autre */
+    .user-details-grid {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+    .certificate-id {
+        margin-top: 0.5rem; /* Petit espace quand les colonnes sont empilées */
+    }
+}
+
+
+
+/* ====================== OVERALL SCORE (Duolingo-like) ====================== */
+:root {
+  --det-green: #78C80A;         /* vert duolingo (ton svg d'en-tête) */
+  --det-green-dark: #58a700;    /* variante contrastée utilisée ailleurs */
+  --det-gray-track: #e5e5e5;
+  --det-gray-text: #777;
+  --det-score-font-size: 3.25rem; /* valeur desktop, responsive plus bas */
+}
+
+/* Conteneur global de la section */
+.score-section {
+  margin-top: 2.5rem;
+  margin-bottom: 2.5rem;
+}
+.score-section > h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: #3c3c3c;
+}
+
+/* Carte encadrée */
+.score-box {
+  display: flex;
+  align-items: stretch;
+  border: 1px solid var(--det-gray-track);
+  border-radius: 12px;
+  overflow: hidden;
+  background:#fff;
+}
+
+/* Colonne jauge */
+.score-box-gauge {
+  flex: 0 0 auto;
+  padding: 1.75rem 2.25rem;
+  border-right: 1px solid var(--det-gray-track);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+}
+
+/* Figure jauge */
+.det-gauge {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  display:block;
+  margin:0;
+}
+
+.logo img {
+    width: 250%;
+    height: auto;
+   
+}
+
+.logo2 img {
+    width: 250px;
+    height: auto;
+   
+}
+
+.score-box-gauge img {
+    width: 200px;
+    height: auto;
+   
+}
+
+/* SVG occupant tout l'espace */
+.det-gauge-svg {
+  width:100%;
+  height:100%;
+  transform: rotate(-90deg); /* départ à 12h pour la progression */
+}
+
+/* Anneau (track) */
+.det-gauge-track {
+  fill:none;
+  stroke:var(--det-gray-track);
+  stroke-width:12;
+}
+
+/* Progression */
+.det-gauge-progress {
+  fill:none;
+  stroke:var(--det-green);
+  stroke-width:12;
+  stroke-linecap:round;
+  transition: stroke-dashoffset 0.8s ease;
+}
+
+/* Centre numérique */
+.det-gauge-center {
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  pointer-events:none;
+  text-align:center;
+}
+
+.det-gauge-score {
+  font-weight:800;
+  font-size:var(--det-score-font-size);
+  line-height:1;
+  color:#3c3c3c;
+}
+
+.det-gauge-scale {
+  margin-top:0.4rem;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  font-size:0.85rem;
+  font-weight:700;
+  color:var(--det-gray-text);
+  padding:0 0.5rem;
+}
+
+/* Colonne description */
+.score-box-desc {
+  flex:1 1 auto;
+  padding:1.75rem 2.25rem;
+}
+
+.score-box-desc > h4 {
+  font-size:1.15rem;
+  font-weight:800;
+  margin-bottom:0.75rem;
+  color:#3c3c3c;
+}
+
+/* Liste bullets avec icônes check */
+.score-bullets {
+  list-style:none;
+  display:grid;
+  gap:0.75rem;
+  max-width:600px;
+}
+
+
+
+.score-bullets li {
+  display:grid;
+  grid-template-columns:auto 1fr;
+  align-items:start;
+  column-gap:0.75rem;
+  font-size:0.95rem;
+  line-height:1.35;
+  color:#3c3c3c;
+}
+
+.score-bullets .check-icon {
+  width:20px;
+  height:20px;
+  border-radius:50%;
+  background:var(--det-green);
+  position:relative;
+}
+
+/* Petit check blanc au centre (pseudo) */
+.score-bullets .check-icon::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  margin:auto;
+  width:10px;
+  height:6px;
+  border-left:2px solid #fff;
+  border-bottom:2px solid #fff;
+  transform:rotate(-45deg) translateY(-1px);
+  transform-origin:center;
+}
+
+/* -------------------- Responsive -------------------- */
+@media (max-width: 768px) {
+  :root {
+    --det-score-font-size: 2.75rem;
+  }
+  .score-box {
+    flex-direction:column;
+  }
+  .score-box-gauge {
+    border-right:none;
+    border-bottom:1px solid var(--det-gray-track);
+    padding:1.5rem 0;
+  }
+  .score-box-desc {
+    padding:1.5rem 1.25rem;
+  }
+  .det-gauge {
+    width:160px;
+    height:160px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --det-score-font-size: 2.5rem;
+  }
+  .det-gauge {
+    width:140px;
+    height:140px;
+  }
+  .score-bullets {
+    gap:0.6rem;
+  }
+  .score-bullets li {
+    font-size:0.9rem;
+  }
+}
+/* ========================================================================== */
+
+
+/* --- Section des sous-scores --- */
+.subscore-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.8rem;
+    border: 1px solid var(--det-gray-track);
+    border-radius: 12px;
+    color: #fafafa;
+}
+
+.subscore-item {
+    background-color: #fff;
+    border: 1px solid #fff;
+    
+    padding: 1.5rem 1rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.subscore-title {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #000;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.subscore-value {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #3c3c3c;
+    line-height: 1.2;
+}
+
+.subscore-ability {
+    font-size: 0.85rem;
+    color: #777;
+    margin-top: 0.25rem;
+}
+
+/* --- Texte de vérification --- */
+.verify-text {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* --- Media Queries pour la responsivité --- */
+@media (max-width: 992px) {
+    .main-nav {
+        display: none; /* Simplification pour les écrans plus petits */
+    }
+    .header-container {
+        justify-content: space-between;
+    }
+    .certificate-id {
+        margin-left: 0;
+        text-align: left;
+        width: 100%;
+        margin-top: 1rem;
+    }
+    .user-info {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-header {
+        padding: 1rem;
+    }
+    .main-content {
+        padding: 1rem;
+    }
+    .certificate-body {
+        padding: 1.5rem;
+    }
+    .score-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .score-description ul {
+        text-align: left;
+    }
+    .subscore-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .user-info {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .certificate-id {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-actions .btn-secondary {
+        display: none; /* Cacher le bouton "Se connecter" sur les très petits écrans */
+    }
+    .subscore-grid {
+        grid-template-columns: 1fr;
+    }
+    .score-value {
+        font-size: 3rem;
+    }
+    .score-gauge {
+        width: 150px;
+        height: 150px;
+    }
+    .score-gauge-inner {
+        width: 125px;
+        height: 125px;
+    }
+    .subscore-value {
+        font-size: 2rem;
+    }
+}
+
+/* --- FOOTER SECTION --- */
+.main-footer-section {
+    background-color: #78c800; /* Le vert vif de Duolingo */
+    color: #ffffff;
+    padding: 4rem 2rem;
+    font-family: 'Nunito', sans-serif;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-top {
+    display: grid;
+    /* 1.5fr pour le logo, 1fr pour les autres colonnes */
+    grid-template-columns: 1.5fr repeat(4, 1fr);
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.footer-logo img {
+    width: 200px;
+    height: auto;
+}
+
+.footer-logo svg {
+    flex-shrink: 0;
+}
+
+.footer-column h4 {
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    text-transform: capitalize;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column li {
+    margin-bottom: 1rem;
+}
+
+.footer-column a {
+    color: #ffffff;
+    text-decoration: none;
+    opacity: 0.9;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.footer-column a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+.footer-divider {
+    border: none;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.3);
+    margin-bottom: 2rem;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.language-selector {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-weight: 700;
+}
+
+.language-selector svg {
+    stroke: #ffffff;
+}
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.social-icons a {
+    color: #ffffff;
+    opacity: 0.9;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.social-icons a:hover {
+    opacity: 1;
+}
+
+.social-icons svg {
+    display: block;
+}
+
+/* --- RESPONSIVITÉ DU FOOTER --- */
+@media (max-width: 992px) {
+    .footer-top {
+        grid-template-columns: 1.5fr repeat(2, 1fr); /* Passe à 3 colonnes */
+    }
+}
+
+@media (max-width: 768px) {
+    .main-footer-section {
+        padding: 3rem 1.5rem;
+    }
+    .footer-top {
+        grid-template-columns: repeat(2, 1fr); /* Passe à 2 colonnes */
+    }
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .footer-top {
+        grid-template-columns: 1fr; /* Passe à 1 colonne */
+        gap: 2.5rem;
+    }
+    .footer-logo-column {
+        grid-column: 1 / -1; /* Fait en sorte que le logo prenne toute la largeur */
+    }
+}
+/* --- STYLES POUR L'IMPRESSION DU CERTIFICAT --- */
+@media print {
+    /* Cacher les éléments inutiles pour l'impression */
+    .main-header, 
+    .main-footer-section, 
+    .certificate-header,
+    .header-actions {
+        display: none !important;
+    }
+
+    /* S'assurer que le corps de la page et le certificat prennent tout l'espace */
+    body {
+        background-color: #fff !important;
+        color: #000 !important;
+    }
+
+    .main-content {
+        padding: 0 !important;
+    }
+    
+    .certificate-wrapper {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important; /* Ajoute une bordure simple pour le papier */
+        max-width: 100% !important;
+        margin: 0 !important;
+        border-radius: 0 !important;
+    }
+    
+    /* Forcer les couleurs en noir pour une meilleure lisibilité et économiser l'encre */
+    * {
+        color: #000 !important;
+        background-color: transparent !important;
+    }
+
+    /* Retirer la bordure autour du bloc de score */
+    .score-content-updated {
+        border: none !important;
+    }
+    
+    /* Retirer la ligne de séparation verticale pour un look plus propre sur papier */
+    .score-gauge-wrapper {
+        border-right: none !important;
+    }
+    
+    a {
+        text-decoration: none !important;
+    }
+
+    /* Le lien de vérification doit rester visible et lisible */
+    .verify-text a {
+        color: #000 !important;
+        font-weight: bold;
+    }
+}
